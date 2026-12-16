@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.DS_Store
+*.log
+
+# Cache
+cache/
+.cache/
+
+# Temporary files
+*.tmp
+# Large generated road-network files
+data/*.graphml
